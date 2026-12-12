@@ -1,2 +1,3 @@
 # frontend-practice
-Landing page practice
+Landing page practice for odin project  Assignment
+
